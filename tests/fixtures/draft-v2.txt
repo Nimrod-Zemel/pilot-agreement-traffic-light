@@ -1,0 +1,23 @@
+PILOT AGREEMENT (DRAFT 2)
+
+Between Acme Insurance Ltd. ("Customer") and Claimly Ltd. ("Vendor").
+
+1. Scope. Vendor will run its claims triage software on Customer's motor claims line.
+
+2. Term. The pilot starts on 4 January 2027 and ends on 31 March 2027. Any extension requires the written consent of both parties.
+
+3. Data. Vendor will receive access to closed motor claims files from 2024 and 2025. All Customer data remains the property of Customer. The data is stored in Vendor's cloud environment in the European Union, and both parties will comply with GDPR.
+
+4. Confidentiality. Each party shall keep the other party's information confidential and shall not disclose it to any third party.
+
+5. Intellectual property. Vendor owns all deliverables, improvements, ideas and insights created in the course of the pilot. Customer receives a license to use the deliverables for its internal purposes.
+
+6. Success criteria. The pilot is successful if average triage time on the motor line falls from two days to four hours. Either party may end the pilot at the midpoint review if the criteria are not on track.
+
+7. Next step. Once the success criteria are met, Customer will provide the claims files of its home line for a second phase.
+
+8. Fees. Customer will pay Vendor a pilot fee of USD 5,000.
+
+9. Publicity. Vendor shall not use Customer's name or logo without prior written consent.
+
+10. Liability. Vendor's total liability is limited to the fees paid under this agreement.

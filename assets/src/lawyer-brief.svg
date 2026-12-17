@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E1830"/><stop offset="1" stop-color="#18284D"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1 1 L11 6 L1 11" fill="none" stroke="#F7F4EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect width="1600" height="400" fill="url(#bg)"/>
+<rect x="96" y="44" width="440" height="280" rx="18" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2"/>
+<text x="126" y="88" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">the card</text>
+<circle cx="140" cy="128" r="11" fill="#E5534B" fill-opacity="1.0"/>
+<rect x="168" y="123" width="300" height="10" rx="5" fill="#F7F4EC" fill-opacity="0.3"/>
+<circle cx="140" cy="166" r="11" fill="#F2B134" fill-opacity="1.0"/>
+<rect x="168" y="161" width="250" height="10" rx="5" fill="#F7F4EC" fill-opacity="0.3"/>
+<circle cx="140" cy="204" r="11" fill="#3FB27F" fill-opacity="1.0"/>
+<rect x="168" y="199" width="320" height="10" rx="5" fill="#F7F4EC" fill-opacity="0.3"/>
+<circle cx="140" cy="242" r="11" fill="#3FB27F" fill-opacity="1.0"/>
+<rect x="168" y="237" width="270" height="10" rx="5" fill="#F7F4EC" fill-opacity="0.3"/>
+<circle cx="140" cy="280" r="11" fill="none" stroke="#F7F4EC" stroke-opacity="0.7" stroke-width="2.5"/>
+<rect x="168" y="275" width="290" height="10" rx="5" fill="#F7F4EC" fill-opacity="0.3"/>
+<text x="316" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#93A3C4" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">what the text says, clause by clause</text>
+<line x1="572" y1="190" x2="642" y2="190" stroke="#F7F4EC" stroke-opacity="0.8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="678" y="30" width="520" height="310" rx="18" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2"/>
+<text x="708" y="74" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">business brief for the lawyer</text>
+<circle cx="722" cy="110" r="6" fill="#F7F4EC" fill-opacity="0.7"/>
+<text x="742" y="116" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" fill="#F7F4EC" fill-opacity="0.9" text-anchor="start" letter-spacing="0">what matters to the venture</text>
+<circle cx="722" cy="156" r="6" fill="#F7F4EC" fill-opacity="0.7"/>
+<text x="742" y="162" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" fill="#F7F4EC" fill-opacity="0.9" text-anchor="start" letter-spacing="0">what the text says, quoted</text>
+<circle cx="722" cy="202" r="6" fill="#F7F4EC" fill-opacity="0.7"/>
+<text x="742" y="208" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" fill="#F7F4EC" fill-opacity="0.9" text-anchor="start" letter-spacing="0">what is still open</text>
+<circle cx="722" cy="248" r="6" fill="#F7F4EC" fill-opacity="0.7"/>
+<text x="742" y="254" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" fill="#F7F4EC" fill-opacity="0.9" text-anchor="start" letter-spacing="0">the founder's questions</text>
+<rect x="708" y="286" width="330" height="36" rx="18" fill="#F2B134" fill-opacity="0.16" stroke="#F2B134" stroke-width="2"/>
+<text x="873.0" y="310" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F7F4EC" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">no contract wording</text>
+<text x="938" y="374" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#93A3C4" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">the business side only</text>
+<line x1="1232" y1="190" x2="1288" y2="190" stroke="#F7F4EC" stroke-opacity="0.8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1410" y="168" font-family="'Inter Display', Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#F7F4EC" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">the lawyer</text>
+<text x="1410" y="204" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#F7F4EC" fill-opacity="0.9" text-anchor="middle" letter-spacing="0">drafts and advises</text>
+<text x="1410" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#93A3C4" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">the authority on wording</text>
+</svg>

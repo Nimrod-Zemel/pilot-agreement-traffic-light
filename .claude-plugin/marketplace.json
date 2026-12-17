@@ -1,0 +1,17 @@
+{
+  "name": "venture-engineer-pilot-light",
+  "description": "Traffic-Light Pilot Agreements, a skill by Nimrod Zemel for founders: a business review of a pilot agreement, clause by clause, with a color and a quote for each.",
+  "owner": {
+    "name": "Nimrod Zemel",
+    "url": "https://github.com/Nimrod-Zemel"
+  },
+  "plugins": [
+    {
+      "name": "pilot-agreement-traffic-light",
+      "source": "./",
+      "description": "A business review of a pilot or design partner agreement: a color and a quote for each of fourteen clauses, a negotiation list, a comparison between drafts and a business page for the lawyer.",
+      "category": "business",
+      "tags": ["founders", "pilot", "design-partner", "agreement", "negotiation"]
+    }
+  ]
+}

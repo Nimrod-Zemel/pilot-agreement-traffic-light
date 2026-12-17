@@ -1,0 +1,34 @@
+{
+  "skill": "pilot-agreement-traffic-light",
+  "origin": "The author's Notion page \"Traffic-Light Pilot-Agreement Guidelines\", V4 of 11 May 2025, read on 30 November 2026 and again on 17 December 2026. The page holds a Hebrew and an English version.",
+  "reading_copy": "pilot-traffic-light.he.md",
+  "copies": {"en": "pilot-traffic-light.en.md"},
+  "sections": [
+    {
+      "heading": "איך להשתמש בטבלה",
+      "status": "engine",
+      "where": ["table:tiers", "command:clauses", "command:plan", "string:plan.order", "file:references/method.md"]
+    },
+    {
+      "heading": "🟥 אדום – העוגנים הקריטיים בכל הסכם",
+      "status": "engine",
+      "where": ["table:clauses", "table:checks", "table:verdict", "command:card", "string:advice.must.absent", "string:advice.must.against"],
+      "note": "The skill calls this tier must, and keeps the color red for its own recommendation about the founder's text."
+    },
+    {
+      "heading": "🟨 צהוב – רצוי מאוד (Nice-to-Have)",
+      "status": "engine",
+      "where": ["table:clauses", "table:checks", "table:verdict", "command:card", "string:advice.wanted.absent"]
+    },
+    {
+      "heading": "🟩 ירוק – Jackpot אם הצלחתם להשיג",
+      "status": "engine",
+      "where": ["table:clauses", "table:checks", "table:verdict", "command:card", "string:advice.jackpot.met", "string:advice.jackpot.absent"]
+    }
+  ],
+  "verbatim": [
+    {"table": "clauses", "field": "he", "copy": "pilot-traffic-light.he.md"},
+    {"table": "clauses", "field": "en", "copy": "pilot-traffic-light.en.md"}
+  ],
+  "not_verbatim": "The reasons beside each clause (why_he, why_en) are the guide's reasons, lightly edited for reading on a card. The checks are questions written for the skill from those reasons."
+}

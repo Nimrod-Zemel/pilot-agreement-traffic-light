@@ -1,0 +1,24 @@
+{
+  "name": "pilot-agreement-traffic-light",
+  "displayName": "Traffic-Light Pilot Agreements",
+  "version": "0.1.0",
+  "description": "A business review of a pilot or design partner agreement for founders: every one of the guide's fourteen clauses gets a color with the quote it rests on, so you know what to accept, what to negotiate and where to stop and think. A recommendation, never a decision, and never legal advice.",
+  "author": {
+    "name": "Nimrod Zemel",
+    "url": "https://github.com/Nimrod-Zemel"
+  },
+  "homepage": "https://github.com/Nimrod-Zemel/pilot-agreement-traffic-light",
+  "repository": "https://github.com/Nimrod-Zemel/pilot-agreement-traffic-light",
+  "license": "Apache-2.0",
+  "keywords": [
+    "startup",
+    "founders",
+    "pilot",
+    "design-partner",
+    "proof-of-value",
+    "agreement",
+    "negotiation",
+    "bizdev",
+    "dan-launchpad"
+  ]
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.no-bytecode-cache/
+.venv/
+.DS_Store
+*.tmp
+/dist/
+/pilot.json
+/lawyer-brief.md

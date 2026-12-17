@@ -1,0 +1,34 @@
+name: twin
+
+# The skill lives in two places: here, and inside the bizdev-cbo package.
+# Every change is made in both. This job compares the two copies file by file
+# and fails when they differ, so a change made in one place only is noticed.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  twin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Nimrod-Zemel/bizdev-cbo
+          path: .twin
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: The copy inside bizdev-cbo is the same skill
+        run: python -B tools/twin.py --against .twin/bizdev-cbo/skills/pilot-agreement-traffic-light

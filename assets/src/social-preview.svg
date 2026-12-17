@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E1830"/><stop offset="1" stop-color="#18284D"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1 1 L11 6 L1 11" fill="none" stroke="#F7F4EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<circle cx="82" cy="150" r="9" fill="#3FB27F" fill-opacity="1.0"/>
+<circle cx="109" cy="150" r="9" fill="#F2B134" fill-opacity="1.0"/>
+<circle cx="136" cy="150" r="9" fill="#E5534B" fill-opacity="1.0"/>
+<text x="72" y="210" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#93A3C4" fill-opacity="1.0" text-anchor="start" letter-spacing="3">A SKILL FOR FOUNDERS</text>
+<text x="68" y="296" font-family="'Inter Display', Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="800" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="-3">Traffic-Light</text>
+<text x="68" y="378" font-family="'Inter Display', Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="800" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="-3">Pilot Agreements</text>
+<text x="72" y="432" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="500" fill="#F7F4EC" fill-opacity="0.92" text-anchor="start" letter-spacing="0">What to accept, what to negotiate,</text>
+<text x="72" y="468" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="500" fill="#F7F4EC" fill-opacity="0.92" text-anchor="start" letter-spacing="0">and where to walk away.</text>
+<text x="72" y="506" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#93A3C4" fill-opacity="1.0" text-anchor="start" letter-spacing="0">A business view, not a legal one. Every color with its quote.</text>
+<path d="M822 96 H1108 A22 22 0 0 1 1130 118 V144 A22 22 0 0 1 1108 166 H866 L830 192 L838 166 H822 A22 22 0 0 1 800 144 V118 A22 22 0 0 1 822 96 Z" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round"/>
+<text x="830" y="141" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">“ends on 31 March 2027”</text>
+<path d="M896 178 v26 h30" fill="none" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="952" cy="204" r="10" fill="#3FB27F" fill-opacity="1.0"/>
+<text x="974" y="212" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#F7F4EC" fill-opacity="0.95" text-anchor="start" letter-spacing="0">fine to accept</text>
+<path d="M822 260 H1098 A22 22 0 0 1 1120 282 V308 A22 22 0 0 1 1098 330 H866 L830 356 L838 330 H822 A22 22 0 0 1 800 308 V282 A22 22 0 0 1 822 260 Z" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round"/>
+<text x="830" y="305" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">“liability is unlimited”</text>
+<path d="M896 342 v26 h30" fill="none" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="952" cy="368" r="10" fill="#F2B134" fill-opacity="1.0"/>
+<text x="974" y="376" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#F7F4EC" fill-opacity="0.95" text-anchor="start" letter-spacing="0">to negotiate</text>
+<path d="M822 424 H1194 A22 22 0 0 1 1216 446 V472 A22 22 0 0 1 1194 494 H866 L830 520 L838 494 H822 A22 22 0 0 1 800 472 V446 A22 22 0 0 1 822 424 Z" fill="#F7F4EC" fill-opacity="0.06" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round"/>
+<text x="830" y="469" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#F7F4EC" fill-opacity="1.0" text-anchor="start" letter-spacing="0">“owned exclusively by Customer”</text>
+<path d="M896 506 v26 h30" fill="none" stroke="#F7F4EC" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="952" cy="532" r="10" fill="#E5534B" fill-opacity="1.0"/>
+<text x="974" y="540" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#F7F4EC" fill-opacity="0.95" text-anchor="start" letter-spacing="0">stop and think</text>
+</svg>

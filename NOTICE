@@ -1,0 +1,29 @@
+Traffic-Light Pilot Agreements (pilot-agreement-traffic-light)
+Copyright 2026 Nimrod Zemel
+
+Licensed under the Apache License, Version 2.0. The full terms travel with
+this notice: LICENSE in the repository, LICENSE.txt inside the skill package.
+
+Where the content comes from:
+
+  The fourteen clauses, their three tiers and the reason for each come from
+  the traffic-light guide to a pilot agreement with a design partner, a
+  working document of Dan Launchpad, Tel Aviv University's venture
+  enhancement program, written by the author of this skill. Two reading
+  copies of the guide are kept under docs/guide. They are not open source,
+  and the note next to them says so.
+
+This work contains material adapted from another open-source project:
+
+  founder-skills (lool-ventures/founder-skills on GitHub)
+  Copyright 2026 lool ventures. Licensed under the Apache License, Version 2.0.
+  The page structure of README.md and README.he.md in the source repository
+  is adapted from the README of founder-skills and was rewritten for this
+  skill. The READMEs are not part of the skill package.
+
+The entry script, the mutation tool, the package tool and the picture
+generator were carried over from bizdev-cbo and grants-inkind-support-IL, by
+the same author.
+
+The record of every source, with its commit and the full text of its
+license, is THIRD_PARTY_NOTICES.md in the source repository.
